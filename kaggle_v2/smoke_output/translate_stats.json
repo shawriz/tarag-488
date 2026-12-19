@@ -1,0 +1,45 @@
+{
+ "records": {
+  "items": 6042,
+  "passed_first_try": 5372,
+  "passed_after_retry": 369,
+  "passed_at_attempt_3": 110,
+  "failed_after_retry": 301,
+  "pass_rate": 0.9502,
+  "problems_left_by_type": {
+   "number": 186,
+   "time": 47,
+   "Chinese characters left": 40,
+   "pesticide name": 29,
+   "dilution not written as N-fold": 12,
+   "pest name": 9,
+   "percentage": 3,
+   "missing month": 1
+  }
+ },
+ "questions": {
+  "items": 2630,
+  "passed_first_try": 2159,
+  "passed_after_retry": 386,
+  "passed_at_attempt_3": 23,
+  "failed_after_retry": 85,
+  "pass_rate": 0.9677,
+  "problems_left_by_type": {
+   "Chinese characters left": 53,
+   "pest name": 23,
+   "no JSON in reply": 6,
+   "empty translation": 6,
+   "number": 3
+  }
+ },
+ "records_in_this_run": 6042,
+ "questions_in_this_run": 2630,
+ "records_total": 6042,
+ "questions_total": 2630,
+ "minutes_this_run": 203.6,
+ "model_load_minutes": 3.2,
+ "seconds_per_item_without_model_load": {
+  "records": 1.313,
+  "questions": 1.434
+ }
+}

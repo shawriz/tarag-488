@@ -1,0 +1,58 @@
+# Environment
+.env
+.venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments
+venv/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large files / archives
+*.zip
+*.tar.gz
+*.rar
+
+# Build outputs
+*.egg-info/
+dist/
+build/
+
+# Logs
+*.log
+
+# Database
+*.sqlite
+*.db
+
+# Testing
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Large data directories
+data/
+results/
+results_v2/
+models/
+
+# Report outputs
+report_latex/
+report_latex_before_v2/

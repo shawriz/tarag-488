@@ -1,0 +1,88 @@
+{
+ "questions": 50,
+ "cosine_st_vs_onnx": {
+  "min": 1.0,
+  "mean": 1.0
+ },
+ "vector": {
+  "same_vectors": {
+   "identical_top10_order": "50/50",
+   "same_top10_set": "50/50",
+   "same_top1": "50/50",
+   "R@1": 0.52,
+   "R@10": 0.9
+  },
+  "onnx_vectors": {
+   "identical_top10_order": "50/50",
+   "same_top10_set": "50/50",
+   "same_top1": "50/50",
+   "R@1": 0.52,
+   "R@10": 0.9
+  },
+  "reference": {
+   "R@1": 0.52,
+   "R@10": 0.9
+  }
+ },
+ "hybrid": {
+  "same_vectors": {
+   "identical_top10_order": "50/50",
+   "same_top10_set": "50/50",
+   "same_top1": "50/50",
+   "R@1": 0.48,
+   "R@10": 0.94
+  },
+  "onnx_vectors": {
+   "identical_top10_order": "50/50",
+   "same_top10_set": "50/50",
+   "same_top1": "50/50",
+   "R@1": 0.48,
+   "R@10": 0.94
+  },
+  "reference": {
+   "R@1": 0.48,
+   "R@10": 0.94
+  }
+ },
+ "time_aware": {
+  "same_vectors": {
+   "identical_top10_order": "50/50",
+   "same_top10_set": "50/50",
+   "same_top1": "50/50",
+   "R@1": 0.64,
+   "R@10": 0.94
+  },
+  "onnx_vectors": {
+   "identical_top10_order": "50/50",
+   "same_top10_set": "50/50",
+   "same_top1": "50/50",
+   "R@1": 0.64,
+   "R@10": 0.94
+  },
+  "reference": {
+   "R@1": 0.64,
+   "R@10": 0.94
+  }
+ },
+ "bm25": {
+  "same_vectors": {
+   "identical_top10_order": "50/50",
+   "same_top10_set": "50/50",
+   "same_top1": "50/50",
+   "R@1": 0.46,
+   "R@10": 0.82
+  },
+  "onnx_vectors": {
+   "identical_top10_order": "50/50",
+   "same_top10_set": "50/50",
+   "same_top1": "50/50",
+   "R@1": 0.46,
+   "R@10": 0.82
+  },
+  "reference": {
+   "R@1": 0.46,
+   "R@10": 0.82
+  }
+ },
+ "all_top10_sets_identical": true
+}

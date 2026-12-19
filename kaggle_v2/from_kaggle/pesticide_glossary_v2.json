@@ -1,0 +1,3762 @@
+{
+ "多菌灵": {
+  "en": "carbendazim",
+  "source": "groq+gemini (agreed)",
+  "mentions": 525
+ },
+ "百菌清": {
+  "en": "chlorothalonil",
+  "source": "groq+gemini (agreed)",
+  "mentions": 446
+ },
+ "甲基托布津": {
+  "en": "thiophanate-methyl",
+  "source": "groq+gemini (agreed)",
+  "mentions": 281
+ },
+ "苯菌灵": {
+  "en": "benomyl",
+  "source": "groq+gemini (agreed)",
+  "mentions": 256
+ },
+ "辛硫磷": {
+  "en": "phoxim",
+  "source": "groq+gemini (agreed)",
+  "mentions": 255
+ },
+ "甲基硫菌灵": {
+  "en": "thiophanate-methyl",
+  "source": "groq+gemini (agreed)",
+  "mentions": 226
+ },
+ "敌敌畏": {
+  "en": "dichlorvos",
+  "source": "groq+gemini (agreed)",
+  "mentions": 140
+ },
+ "三唑酮": {
+  "en": "triadimefon",
+  "source": "groq+gemini (agreed)",
+  "mentions": 140
+ },
+ "扑海因": {
+  "en": "iprodione",
+  "source": "groq+gemini (agreed)",
+  "mentions": 122
+ },
+ "加瑞农": {
+  "en": "kasugamycin-copper oxychloride",
+  "source": "groq+gemini (agreed)",
+  "mentions": 111
+ },
+ "腐霉利": {
+  "en": "procymidone",
+  "source": "groq+gemini (agreed)",
+  "mentions": 89
+ },
+ "氢氧化铜": {
+  "en": "copper hydroxide",
+  "source": "groq+gemini (agreed)",
+  "mentions": 81
+ },
+ "碱式硫酸铜": {
+  "en": "basic copper sulfate",
+  "source": "groq+gemini (agreed)",
+  "mentions": 74
+ },
+ "阿维菌素": {
+  "en": "abamectin",
+  "source": "groq+gemini (agreed)",
+  "mentions": 68
+ },
+ "甲霜灵": {
+  "en": "metalaxyl",
+  "source": "groq+gemini (agreed)",
+  "mentions": 43
+ },
+ "氧氯化铜": {
+  "en": "copper oxychloride",
+  "source": "groq+gemini (agreed)",
+  "mentions": 30
+ },
+ "马拉硫磷": {
+  "en": "malathion",
+  "source": "groq+gemini (agreed)",
+  "mentions": 30
+ },
+ "植病灵": {
+  "en": "Zhibingling",
+  "source": "groq+gemini (agreed)",
+  "mentions": 24
+ },
+ "利得": {
+  "en": "Lide",
+  "source": "groq+gemini (agreed)",
+  "mentions": 21
+ },
+ "杀虫双": {
+  "en": "thiosultap-disodium",
+  "source": "groq+gemini (agreed)",
+  "mentions": 19
+ },
+ "氟硅唑": {
+  "en": "flusilazole",
+  "source": "groq+gemini (agreed)",
+  "mentions": 19
+ },
+ "甲霜铜": {
+  "en": "metalaxyl-copper oxychloride",
+  "source": "groq+gemini (agreed)",
+  "mentions": 19
+ },
+ "农用链霉素": {
+  "en": "streptomycin",
+  "source": "groq+gemini (agreed)",
+  "mentions": 17
+ },
+ "硫磺": {
+  "en": "sulfur",
+  "source": "groq+gemini (agreed)",
+  "mentions": 17
+ },
+ "双效灵": {
+  "en": "Shuangxiaoling",
+  "source": "groq+gemini (agreed)",
+  "mentions": 11
+ },
+ "甲霜灵锰锌": {
+  "en": "metalaxyl-mancozeb",
+  "source": "groq+gemini (agreed)",
+  "mentions": 11
+ },
+ "螟施净": {
+  "en": "Mingshijing",
+  "source": "groq+gemini (agreed)",
+  "mentions": 11
+ },
+ "对硫磷": {
+  "en": "parathion",
+  "source": "groq+gemini (agreed)",
+  "mentions": 9
+ },
+ "病毒王": {
+  "en": "Bingduwang",
+  "source": "groq+gemini (agreed)",
+  "mentions": 9
+ },
+ "复生": {
+  "en": "Fusheng",
+  "source": "groq+gemini (agreed)",
+  "mentions": 8
+ },
+ "溶菌灵": {
+  "en": "Rongjunling",
+  "source": "groq+gemini (agreed)",
+  "mentions": 7
+ },
+ "抗毒丰": {
+  "en": "Kangdufeng",
+  "source": "groq+gemini (agreed)",
+  "mentions": 7
+ },
+ "王星": {
+  "en": "Wangxing",
+  "source": "groq+gemini (agreed)",
+  "mentions": 7
+ },
+ "拌种灵": {
+  "en": "banzhongling",
+  "source": "groq+gemini (agreed)",
+  "mentions": 6
+ },
+ "马拉松": {
+  "en": "malathion",
+  "source": "groq+gemini (agreed)",
+  "mentions": 6
+ },
+ "瑞毒霉锰锌": {
+  "en": "metalaxyl-mancozeb",
+  "source": "groq+gemini (agreed)",
+  "mentions": 6
+ },
+ "硫酸链霉素": {
+  "en": "streptomycin sulfate",
+  "source": "groq+gemini (agreed)",
+  "mentions": 6
+ },
+ "甲霜灵·锰锌": {
+  "en": "metalaxyl-mancozeb",
+  "source": "groq+gemini (agreed)",
+  "mentions": 6
+ },
+ "抑食肼": {
+  "en": "yishijing",
+  "source": "groq+gemini (agreed)",
+  "mentions": 5
+ },
+ "益舒丰": {
+  "en": "Yishufeng",
+  "source": "groq+gemini (agreed)",
+  "mentions": 5
+ },
+ "复果": {
+  "en": "Fuguo",
+  "source": "groq+gemini (agreed)",
+  "mentions": 5
+ },
+ "蚧死净": {
+  "en": "Jiesijing",
+  "source": "groq+gemini (agreed)",
+  "mentions": 4
+ },
+ "喹硫磷": {
+  "en": "quinalphos",
+  "source": "groq+gemini (agreed)",
+  "mentions": 4
+ },
+ "菌立灭": {
+  "en": "Junlimie",
+  "source": "groq+gemini (agreed)",
+  "mentions": 4
+ },
+ "霜霉清": {
+  "en": "Shuangmeiqing",
+  "source": "groq+gemini (agreed)",
+  "mentions": 4
+ },
+ "三唑磷": {
+  "en": "triazophos",
+  "source": "groq+gemini (agreed)",
+  "mentions": 4
+ },
+ "卵虫净": {
+  "en": "Luanchongjing",
+  "source": "groq+gemini (agreed)",
+  "mentions": 4
+ },
+ "二氯异氰尿酸钠": {
+  "en": "sodium dichloroisocyanurate",
+  "source": "groq+gemini (agreed)",
+  "mentions": 4
+ },
+ "庄园乐": {
+  "en": "Zhuangyuanle",
+  "source": "groq+gemini (agreed)",
+  "mentions": 3
+ },
+ "倍生": {
+  "en": "Beisheng",
+  "source": "groq+gemini (agreed)",
+  "mentions": 3
+ },
+ "抑多威": {
+  "en": "Yiduowei",
+  "source": "groq+gemini (agreed)",
+  "mentions": 3
+ },
+ "琥珀酸铜": {
+  "en": "copper succinate",
+  "source": "groq+gemini (agreed)",
+  "mentions": 3
+ },
+ "除线特": {
+  "en": "Chuxiante",
+  "source": "groq+gemini (agreed)",
+  "mentions": 3
+ },
+ "防黑星": {
+  "en": "Fangheixing",
+  "source": "groq+gemini (agreed)",
+  "mentions": 3
+ },
+ "增效多菌灵": {
+  "en": "carbendazim",
+  "source": "groq+gemini (agreed)",
+  "mentions": 3
+ },
+ "氯氧化铜": {
+  "en": "copper oxychloride",
+  "source": "groq+gemini (agreed)",
+  "mentions": 3
+ },
+ "菊杀": {
+  "en": "Jusha",
+  "source": "groq+gemini (agreed)",
+  "mentions": 3
+ },
+ "抑毒星": {
+  "en": "Yiduxing",
+  "source": "groq+gemini (agreed)",
+  "mentions": 3
+ },
+ "病毒克": {
+  "en": "Bingduke",
+  "source": "groq+gemini (agreed)",
+  "mentions": 3
+ },
+ "金叶宝": {
+  "en": "Jinyebao",
+  "source": "groq+gemini (agreed)",
+  "mentions": 3
+ },
+ "广枯灵": {
+  "en": "Guangkuling",
+  "source": "groq+gemini (agreed)",
+  "mentions": 3
+ },
+ "甲胺磷": {
+  "en": "methamidophos",
+  "source": "groq+gemini (agreed)",
+  "mentions": 3
+ },
+ "灭抗铃": {
+  "en": "Miekangling",
+  "source": "groq+gemini (agreed)",
+  "mentions": 3
+ },
+ "新百灵": {
+  "en": "Xinbailing",
+  "source": "groq+gemini (agreed)",
+  "mentions": 3
+ },
+ "虱螟特": {
+  "en": "Shimingte",
+  "source": "groq+gemini (agreed)",
+  "mentions": 3
+ },
+ "施必得": {
+  "en": "Shibide",
+  "source": "groq+gemini (agreed)",
+  "mentions": 2
+ },
+ "七星保": {
+  "en": "Qixingbao",
+  "source": "groq+gemini (agreed)",
+  "mentions": 2
+ },
+ "易宝": {
+  "en": "Yibao",
+  "source": "groq+gemini (agreed)",
+  "mentions": 2
+ },
+ "银果": {
+  "en": "Yinguo",
+  "source": "groq+gemini (agreed)",
+  "mentions": 2
+ },
+ "安福": {
+  "en": "Anfu",
+  "source": "groq+gemini (agreed)",
+  "mentions": 2
+ },
+ "三泰隆": {
+  "en": "Santailong",
+  "source": "groq+gemini (agreed)",
+  "mentions": 2
+ },
+ "消灭灵": {
+  "en": "Xiaomieling",
+  "source": "groq+gemini (agreed)",
+  "mentions": 2
+ },
+ "七星宝": {
+  "en": "Qixingbao",
+  "source": "groq+gemini (agreed)",
+  "mentions": 2
+ },
+ "速凯": {
+  "en": "Sukai",
+  "source": "groq+gemini (agreed)",
+  "mentions": 2
+ },
+ "得益": {
+  "en": "Deyi",
+  "source": "groq+gemini (agreed)",
+  "mentions": 2
+ },
+ "立枯灵": {
+  "en": "Likuling",
+  "source": "groq+gemini (agreed)",
+  "mentions": 2
+ },
+ "黑霉": {
+  "en": "Heimei",
+  "source": "groq+gemini (agreed)",
+  "mentions": 2
+ },
+ "扑海困": {
+  "en": "iprodione",
+  "source": "groq+gemini (agreed)",
+  "mentions": 2
+ },
+ "甲霜锰锌": {
+  "en": "metalaxyl-mancozeb",
+  "source": "groq+gemini (agreed)",
+  "mentions": 2
+ },
+ "烟碱": {
+  "en": "nicotine",
+  "source": "groq+gemini (agreed)",
+  "mentions": 2
+ },
+ "叶马": {
+  "en": "Yema",
+  "source": "groq+gemini (agreed)",
+  "mentions": 2
+ },
+ "象甲净": {
+  "en": "Xiangjiajing",
+  "source": "groq+gemini (agreed)",
+  "mentions": 2
+ },
+ "稻乐丰": {
+  "en": "Daolefeng",
+  "source": "groq+gemini (agreed)",
+  "mentions": 2
+ },
+ "百德福": {
+  "en": "Baidefu",
+  "source": "groq+gemini (agreed)",
+  "mentions": 2
+ },
+ "凯速达": {
+  "en": "Kaisuda",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "巨雷": {
+  "en": "Julei",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "克菌壮": {
+  "en": "Kejunzhuang",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "超微多菌灵": {
+  "en": "carbendazim",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "果面净": {
+  "en": "Guomianjing",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "奇高": {
+  "en": "Qigao",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "平腐灵": {
+  "en": "Pingfuling",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "霉能灵": {
+  "en": "Meinengling",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "多丰": {
+  "en": "Duofeng",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "多菌灵可溶性": {
+  "en": "carbendazim",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "多菌灵超微可湿": {
+  "en": "carbendazim",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "杀虫双大": {
+  "en": "thiosultap-disodium",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "一熏灭": {
+  "en": "Yixunmie",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "氢氧化铜微粒": {
+  "en": "copper hydroxide",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "百菌消": {
+  "en": "chlorothalonil",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "防细菌": {
+  "en": "Fangxijun",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "立枯净": {
+  "en": "Likujing",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "霜霸": {
+  "en": "Shuangba",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "防霉灵": {
+  "en": "Fangmeiling",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "灰霉宁": {
+  "en": "Huimeining",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "抗枯灵": {
+  "en": "Kangkuling",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "氢氧化铜干": {
+  "en": "copper hydroxide",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "加入多菌灵": {
+  "en": "carbendazim",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "多抗霉素": {
+  "en": "polyoxin",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "敌枯双": {
+  "en": "dikushuang",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "劲丹": {
+  "en": "Jindan",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "普海因": {
+  "en": "iprodione",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "多菌灵硫磺": {
+  "en": "carbendazim-sulfur",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "抗毒剂": {
+  "en": "Kangduji",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "粉霉净": {
+  "en": "Fenmeijing",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "除虫精": {
+  "en": "Chuchongjing",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "农抗751": {
+  "en": "nongkang 751",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "链霉素": {
+  "en": "streptomycin",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "甲霜胺锰锌": {
+  "en": "metalaxyl-mancozeb",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "三唑酮硫磺": {
+  "en": "triadimefon-sulfur",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "中保4号": {
+  "en": "Zhongbao 4 Hao",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "敌敌畏丁": {
+  "en": "dichlorvos",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "甲基拖布津": {
+  "en": "thiophanate-methyl",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "氯虫苯甲酰胺": {
+  "en": "chlorantraniliprole",
+  "source": "groq+gemini (agreed)",
+  "mentions": 1
+ },
+ "吡虫啉": {
+  "en": "thiamethoxam",
+  "source": "qwen",
+  "mentions": 150
+ },
+ "代森锰锌": {
+  "en": "mancozeb",
+  "source": "qwen",
+  "mentions": 149
+ },
+ "杀毒矾": {
+  "en": "fosetyl-aluminum",
+  "source": "qwen",
+  "mentions": 139
+ },
+ "溴氰菊酯": {
+  "en": "deltamethrin",
+  "source": "qwen",
+  "mentions": 114
+ },
+ "福美双": {
+  "en": "thiophanate",
+  "source": "qwen",
+  "mentions": 106
+ },
+ "毒死蜱": {
+  "en": "chlorpyrifos",
+  "source": "qwen",
+  "mentions": 106
+ },
+ "退菌特": {
+  "en": "copper sulfate",
+  "source": "qwen",
+  "mentions": 80
+ },
+ "混杀硫": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 76
+ },
+ "络氨铜": {
+  "en": "copper oxychloride",
+  "source": "qwen",
+  "mentions": 74
+ },
+ "乐果": {
+  "en": "dimethoate",
+  "source": "qwen",
+  "mentions": 71
+ },
+ "氰戊菊酯": {
+  "en": "fenvalerate",
+  "source": "qwen",
+  "mentions": 69
+ },
+ "功夫": {
+  "en": "lambda-cyhalothrin",
+  "source": "qwen",
+  "mentions": 68
+ },
+ "新万生": {
+  "en": "pyraclostrobin",
+  "source": "qwen",
+  "mentions": 68
+ },
+ "灭幼脲3号": {
+  "en": "tebufenozide",
+  "source": "qwen",
+  "mentions": 65
+ },
+ "琥胶肥酸铜": {
+  "en": "tecnmium",
+  "source": "qwen",
+  "mentions": 65
+ },
+ "速克灵": {
+  "en": "iprodione",
+  "source": "qwen",
+  "mentions": 59
+ },
+ "代森锌": {
+  "en": "mancozeb",
+  "source": "qwen",
+  "mentions": 56
+ },
+ "异菌脲": {
+  "en": "iprodione",
+  "source": "qwen",
+  "mentions": 55
+ },
+ "普力克": {
+  "en": "prochloraz",
+  "source": "qwen",
+  "mentions": 54
+ },
+ "农利灵": {
+  "en": "validamycin",
+  "source": "qwen",
+  "mentions": 52
+ },
+ "甲基立枯磷": {
+  "en": "metalaxyl",
+  "source": "qwen",
+  "mentions": 51
+ },
+ "恶霉灵": {
+  "en": "florfenicol",
+  "source": "qwen",
+  "mentions": 51
+ },
+ "炭疽福美": {
+  "en": "thiophanate-methyl-captan",
+  "source": "qwen",
+  "mentions": 50
+ },
+ "克露": {
+  "en": "propineb",
+  "source": "qwen",
+  "mentions": 50
+ },
+ "农用硫酸链霉素": {
+  "en": "streptomycin-sulfate",
+  "source": "qwen",
+  "mentions": 49
+ },
+ "氯氰菊酯": {
+  "en": "lambda-cyhalothrin",
+  "source": "qwen",
+  "mentions": 49
+ },
+ "拌种双": {
+  "en": "thiophanate",
+  "source": "qwen",
+  "mentions": 49
+ },
+ "氧化乐果": {
+  "en": "omethoate",
+  "source": "qwen",
+  "mentions": 46
+ },
+ "抗蚜威": {
+  "en": "pymetrozine",
+  "source": "qwen",
+  "mentions": 44
+ },
+ "天王星": {
+  "en": "thiamethoxam",
+  "source": "qwen",
+  "mentions": 41
+ },
+ "杀螟松": {
+  "en": "fenitrothion",
+  "source": "qwen",
+  "mentions": 40
+ },
+ "菌毒清": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 40
+ },
+ "农抗120": {
+  "en": "antabactin",
+  "source": "qwen",
+  "mentions": 38
+ },
+ "克菌丹": {
+  "en": "captanc",
+  "source": "qwen",
+  "mentions": 37
+ },
+ "可杀得": {
+  "en": "kasugamycin",
+  "source": "qwen",
+  "mentions": 36
+ },
+ "甲氰菊酯": {
+  "en": "cypermethrin",
+  "source": "qwen",
+  "mentions": 35
+ },
+ "井冈霉素": {
+  "en": "validamycin",
+  "source": "qwen",
+  "mentions": 33
+ },
+ "速扑杀": {
+  "en": "thiacloprid",
+  "source": "qwen",
+  "mentions": 32
+ },
+ "世高": {
+  "en": "Fludioxonil",
+  "source": "qwen",
+  "mentions": 32
+ },
+ "甲霉灵": {
+  "en": "metalaxyl",
+  "source": "qwen",
+  "mentions": 32
+ },
+ "烯唑醇": {
+  "en": "tebuconazole",
+  "source": "qwen",
+  "mentions": 31
+ },
+ "保得": {
+  "en": "bifenthrin",
+  "source": "qwen",
+  "mentions": 30
+ },
+ "毒克星": {
+  "en": "tebufos",
+  "source": "qwen",
+  "mentions": 30
+ },
+ "扑虱灵": {
+  "en": "triazophos",
+  "source": "qwen",
+  "mentions": 28
+ },
+ "特克多": {
+  "en": "tebucozide",
+  "source": "qwen",
+  "mentions": 28
+ },
+ "菌核净": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 28
+ },
+ "好年冬": {
+  "en": "imidacloprid",
+  "source": "qwen",
+  "mentions": 27
+ },
+ "敌力脱": {
+  "en": "deltamethrin",
+  "source": "qwen",
+  "mentions": 27
+ },
+ "灭扫利": {
+  "en": "cypermethrin",
+  "source": "qwen",
+  "mentions": 26
+ },
+ "绿得保": {
+  "en": "Validamycin",
+  "source": "qwen",
+  "mentions": 25
+ },
+ "功夫菊酯": {
+  "en": "lambda-cyhalothrin",
+  "source": "qwen",
+  "mentions": 25
+ },
+ "溴菌清": {
+  "en": "chlorothalonil",
+  "source": "qwen",
+  "mentions": 25
+ },
+ "杀灭菊酯": {
+  "en": "cypermethrin",
+  "source": "qwen",
+  "mentions": 24
+ },
+ "赛丹": {
+  "en": "cyfluthrin",
+  "source": "qwen",
+  "mentions": 24
+ },
+ "瑞毒霉": {
+  "en": "rustamycin",
+  "source": "qwen",
+  "mentions": 24
+ },
+ "防霉宝": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 24
+ },
+ "氟奎唑": {
+  "en": "flufenoxystrobin",
+  "source": "qwen",
+  "mentions": 24
+ },
+ "萎锈灵": {
+  "en": "validamycin",
+  "source": "qwen",
+  "mentions": 23
+ },
+ "霜霉威": {
+  "en": "pirene",
+  "source": "qwen",
+  "mentions": 23
+ },
+ "速灭杀丁": {
+  "en": "fenitrothion",
+  "source": "qwen",
+  "mentions": 22
+ },
+ "大生M-45": {
+  "en": "mancozeb",
+  "source": "qwen",
+  "mentions": 22
+ },
+ "高效氯氰菊酯": {
+  "en": "lambda-cyhalothrin",
+  "source": "qwen",
+  "mentions": 22
+ },
+ "敌杀死": {
+  "en": "bifenthrin",
+  "source": "qwen",
+  "mentions": 21
+ },
+ "敌百虫": {
+  "en": "trichlorfon",
+  "source": "qwen",
+  "mentions": 21
+ },
+ "敌克松": {
+  "en": "fosetyl-aluminum",
+  "source": "qwen",
+  "mentions": 21
+ },
+ "啶虫脒": {
+  "en": "acetamiprid",
+  "source": "qwen",
+  "mentions": 20
+ },
+ "大富丹": {
+  "en": "Validamycin",
+  "source": "qwen",
+  "mentions": 19
+ },
+ "霜疫灵": {
+  "en": "iprodione",
+  "source": "qwen",
+  "mentions": 19
+ },
+ "灭杀毙": {
+  "en": "abamectin",
+  "source": "qwen",
+  "mentions": 18
+ },
+ "多霉灵": {
+  "en": "carbendazim",
+  "source": "qwen",
+  "mentions": 18
+ },
+ "代森铵": {
+  "en": "mancozeb",
+  "source": "qwen",
+  "mentions": 18
+ },
+ "三唑醇": {
+  "en": "triticonazole",
+  "source": "qwen",
+  "mentions": 18
+ },
+ "爱卡士": {
+  "en": "acephate",
+  "source": "qwen",
+  "mentions": 18
+ },
+ "抑太保": {
+  "en": "Deltamethrin",
+  "source": "qwen",
+  "mentions": 17
+ },
+ "叶蝉散": {
+  "en": "emamectin",
+  "source": "qwen",
+  "mentions": 17
+ },
+ "噻菌铜": {
+  "en": "thiophenate-copper",
+  "source": "qwen",
+  "mentions": 17
+ },
+ "绿颖": {
+  "en": "Lufenuron",
+  "source": "qwen",
+  "mentions": 16
+ },
+ "消菌灵": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 16
+ },
+ "农地乐": {
+  "en": "Acephate",
+  "source": "qwen",
+  "mentions": 15
+ },
+ "咪鲜胺": {
+  "en": "prochloraz",
+  "source": "qwen",
+  "mentions": 15
+ },
+ "腈菌唑": {
+  "en": "myclobutanil",
+  "source": "qwen",
+  "mentions": 14
+ },
+ "除尽": {
+  "en": "deltamethrin",
+  "source": "qwen",
+  "mentions": 14
+ },
+ "特杀螟": {
+  "en": "tiosulfuron-methylinclorpyrifos",
+  "source": "qwen",
+  "mentions": 14
+ },
+ "高效顺反氯氰菊酯": {
+  "en": "lambda-cyhalothrin",
+  "source": "qwen",
+  "mentions": 13
+ },
+ "多硫": {
+  "en": "propylenebisdithiocarbamate",
+  "source": "qwen",
+  "mentions": 13
+ },
+ "乙烯菌核利": {
+  "en": "myclobutanil",
+  "source": "qwen",
+  "mentions": 13
+ },
+ "抗毒剂1号": {
+  "en": "akotoshield1",
+  "source": "qwen",
+  "mentions": 13
+ },
+ "绿乳铜": {
+  "en": "copper hydroxide",
+  "source": "qwen",
+  "mentions": 13
+ },
+ "顺丰3号": {
+  "en": "Sulfoximate",
+  "source": "qwen",
+  "mentions": 13
+ },
+ "乐斯本": {
+  "en": "carbofuran",
+  "source": "qwen",
+  "mentions": 12
+ },
+ "虫酰阱": {
+  "en": "triamide",
+  "source": "qwen",
+  "mentions": 12
+ },
+ "灭菌丹": {
+  "en": "chlorothalonil",
+  "source": "qwen",
+  "mentions": 12
+ },
+ "扑虱蚜": {
+  "en": "acetamiprid",
+  "source": "qwen",
+  "mentions": 12
+ },
+ "敌马": {
+  "en": "deltamethrin",
+  "source": "qwen",
+  "mentions": 12
+ },
+ "克线磷": {
+  "en": "temephos",
+  "source": "qwen",
+  "mentions": 12
+ },
+ "敌菌丹": {
+  "en": "captafol",
+  "source": "qwen",
+  "mentions": 12
+ },
+ "米乐尔": {
+  "en": "Meta",
+  "source": "qwen",
+  "mentions": 12
+ },
+ "顺式氯氰菊酯": {
+  "en": "cypermethrin",
+  "source": "qwen",
+  "mentions": 12
+ },
+ "病毒宁水溶性": {
+  "en": "fungicides",
+  "source": "qwen",
+  "mentions": 12
+ },
+ "福星": {
+  "en": "fenhexamid",
+  "source": "qwen",
+  "mentions": 11
+ },
+ "灭百可": {
+  "en": "teflubenzuron",
+  "source": "qwen",
+  "mentions": 11
+ },
+ "防霉宝超微": {
+  "en": "prochloraz",
+  "source": "qwen",
+  "mentions": 11
+ },
+ "靠山": {
+  "en": "kasugamycin",
+  "source": "qwen",
+  "mentions": 11
+ },
+ "万霉灵": {
+  "en": "carbendazim-thiabendazole",
+  "source": "qwen",
+  "mentions": 11
+ },
+ "炭特灵": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 10
+ },
+ "粉锈宁": {
+  "en": "carbendazim",
+  "source": "qwen",
+  "mentions": 10
+ },
+ "五氯硝基苯": {
+  "en": "pentachloronitrobenzene",
+  "source": "qwen",
+  "mentions": 10
+ },
+ "敌菌灵": {
+  "en": "thiophanate",
+  "source": "qwen",
+  "mentions": 10
+ },
+ "病毒A": {
+  "en": "virginiamycin",
+  "source": "qwen",
+  "mentions": 10
+ },
+ "氟菌唑": {
+  "en": "flutriafol",
+  "source": "qwen",
+  "mentions": 10
+ },
+ "病毒必克": {
+  "en": "guan-copper",
+  "source": "qwen",
+  "mentions": 10
+ },
+ "龙克菌": {
+  "en": "myclobutanil",
+  "source": "qwen",
+  "mentions": 9
+ },
+ "敌死虫": {
+  "en": "thiodicarb",
+  "source": "qwen",
+  "mentions": 9
+ },
+ "克螨特": {
+  "en": "propargite",
+  "source": "qwen",
+  "mentions": 9
+ },
+ "氟氯氰菊酯": {
+  "en": "flumethrin",
+  "source": "qwen",
+  "mentions": 9
+ },
+ "灭多威": {
+  "en": "emamectin",
+  "source": "qwen",
+  "mentions": 9
+ },
+ "克线丹": {
+  "en": "carbofuran",
+  "source": "qwen",
+  "mentions": 9
+ },
+ "来福灵": {
+  "en": "lambda-cyhalothrin",
+  "source": "qwen",
+  "mentions": 9
+ },
+ "克霜氰": {
+  "en": "cymoxanil",
+  "source": "qwen",
+  "mentions": 9
+ },
+ "顺丰2号": {
+  "en": "Fushun2",
+  "source": "qwen",
+  "mentions": 9
+ },
+ "爱苗": {
+  "en": "pyraclostrobin",
+  "source": "qwen",
+  "mentions": 9
+ },
+ "克瘟散": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 9
+ },
+ "高渗抗蚜威": {
+  "en": "acetamiprid",
+  "source": "qwen",
+  "mentions": 8
+ },
+ "卡死克干": {
+  "en": "novaluron",
+  "source": "qwen",
+  "mentions": 8
+ },
+ "亚胺硫磷": {
+  "en": "imidathiofos",
+  "source": "qwen",
+  "mentions": 8
+ },
+ "使百克": {
+  "en": "fludioxonil",
+  "source": "qwen",
+  "mentions": 8
+ },
+ "施保功": {
+  "en": "Shenshang",
+  "source": "qwen",
+  "mentions": 8
+ },
+ "鱼藤酮": {
+  "en": "rotenone",
+  "source": "qwen",
+  "mentions": 8
+ },
+ "安克锰锌": {
+  "en": "metalaxyl-mancozeb",
+  "source": "qwen",
+  "mentions": 8
+ },
+ "托布津": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 8
+ },
+ "力满库": {
+  "en": "thiflumatoxime",
+  "source": "qwen",
+  "mentions": 8
+ },
+ "凯克星": {
+  "en": "tebuconazole",
+  "source": "qwen",
+  "mentions": 8
+ },
+ "辛氰": {
+  "en": "cypermethrin",
+  "source": "qwen",
+  "mentions": 8
+ },
+ "异稻瘟净": {
+  "en": "iprodione",
+  "source": "qwen",
+  "mentions": 8
+ },
+ "复方硫菌灵": {
+  "en": "carbendazim",
+  "source": "qwen",
+  "mentions": 8
+ },
+ "武夷菌素": {
+  "en": "stewartiin",
+  "source": "qwen",
+  "mentions": 8
+ },
+ "辛硫磷丁": {
+  "en": "phoxim",
+  "source": "qwen",
+  "mentions": 8
+ },
+ "可杀得可湿性微粒": {
+  "en": "mancozeb",
+  "source": "qwen",
+  "mentions": 7
+ },
+ "安泰生": {
+  "en": "propiconazole",
+  "source": "qwen",
+  "mentions": 7
+ },
+ "施保克": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 7
+ },
+ "二氯苯醚菊酯": {
+  "en": "deltamethrin",
+  "source": "qwen",
+  "mentions": 7
+ },
+ "菊马": {
+  "en": "lambda-cyhalothrin",
+  "source": "qwen",
+  "mentions": 7
+ },
+ "齐螨素": {
+  "en": "emamectin",
+  "source": "qwen",
+  "mentions": 7
+ },
+ "乐必耕": {
+  "en": "triflumizole",
+  "source": "qwen",
+  "mentions": 7
+ },
+ "乙磷铝": {
+  "en": "aluminum phosphide",
+  "source": "qwen",
+  "mentions": 7
+ },
+ "爱福丁": {
+  "en": "difenzoquat",
+  "source": "qwen",
+  "mentions": 7
+ },
+ "绿叶丹": {
+  "en": "Lvyedan",
+  "source": "qwen",
+  "mentions": 7
+ },
+ "高脂膜": {
+  "en": "High Oils",
+  "source": "qwen",
+  "mentions": 7
+ },
+ "菌克毒克": {
+  "en": "prochloraz",
+  "source": "qwen",
+  "mentions": 7
+ },
+ "灭霉灵": {
+  "en": "captafol",
+  "source": "qwen",
+  "mentions": 7
+ },
+ "纹霉净": {
+  "en": "dimethomorph",
+  "source": "qwen",
+  "mentions": 7
+ },
+ "联苯菊酯": {
+  "en": "bifenthrin",
+  "source": "qwen",
+  "mentions": 7
+ },
+ "戊唑醇": {
+  "en": "tebuconazole",
+  "source": "qwen",
+  "mentions": 7
+ },
+ "硫菌灵": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 7
+ },
+ "倍硫磷": {
+  "en": "bensultap",
+  "source": "qwen",
+  "mentions": 7
+ },
+ "叶枯唑": {
+  "en": "fenoxystrobin",
+  "source": "qwen",
+  "mentions": 7
+ },
+ "氯溴异氰尿酸": {
+  "en": "dibromochlorohydantoin",
+  "source": "qwen",
+  "mentions": 7
+ },
+ "机油": {
+  "en": "pyriproxyfen-oil",
+  "source": "qwen",
+  "mentions": 6
+ },
+ "莫比朗": {
+  "en": "Morpholine",
+  "source": "qwen",
+  "mentions": 6
+ },
+ "强力杀蚧": {
+  "en": "pyriproxifen",
+  "source": "qwen",
+  "mentions": 6
+ },
+ "信生": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 6
+ },
+ "优乐得": {
+  "en": "yucedang",
+  "source": "qwen",
+  "mentions": 6
+ },
+ "桃小灵": {
+  "en": "taoxiaoling",
+  "source": "qwen",
+  "mentions": 6
+ },
+ "三乙膦酸铝": {
+  "en": "aluminum tris(ethylphosphonate)",
+  "source": "qwen",
+  "mentions": 6
+ },
+ "苯醚甲环唑": {
+  "en": "benomyl",
+  "source": "qwen",
+  "mentions": 6
+ },
+ "噻菌灵": {
+  "en": "thiophanate",
+  "source": "qwen",
+  "mentions": 6
+ },
+ "尼索朗": {
+  "en": "Noscapine",
+  "source": "qwen",
+  "mentions": 6
+ },
+ "好力克": {
+  "en": "tebucozide",
+  "source": "qwen",
+  "mentions": 6
+ },
+ "速保利": {
+  "en": "myclobutanil",
+  "source": "qwen",
+  "mentions": 6
+ },
+ "新星": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 6
+ },
+ "利克菌": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 6
+ },
+ "植病灵II号": {
+  "en": "validamycin",
+  "source": "qwen",
+  "mentions": 6
+ },
+ "增效氯氰菊酯": {
+  "en": "cypermethrin",
+  "source": "qwen",
+  "mentions": 6
+ },
+ "纹枯利": {
+  "en": "triticonazole",
+  "source": "qwen",
+  "mentions": 6
+ },
+ "咯菌腈": {
+  "en": "fludioxonil",
+  "source": "qwen",
+  "mentions": 6
+ },
+ "乙滴": {
+  "en": "thiodiazin",
+  "source": "qwen",
+  "mentions": 6
+ },
+ "混合脂肪酸水": {
+  "en": "mixed fatty acids",
+  "source": "qwen",
+  "mentions": 6
+ },
+ "杜邦安打": {
+  "en": "Fenvalerate",
+  "source": "qwen",
+  "mentions": 6
+ },
+ "中生菌素": {
+  "en": "tianamycin",
+  "source": "qwen",
+  "mentions": 6
+ },
+ "灭蚜松": {
+  "en": "dimethoate",
+  "source": "qwen",
+  "mentions": 5
+ },
+ "嘧菌酯": {
+  "en": "azoxystrobin",
+  "source": "qwen",
+  "mentions": 5
+ },
+ "苦参碱": {
+  "en": "crotalaria",
+  "source": "qwen",
+  "mentions": 5
+ },
+ "三唑锡": {
+  "en": "triflumizole",
+  "source": "qwen",
+  "mentions": 5
+ },
+ "田安": {
+  "en": "thiodan",
+  "source": "qwen",
+  "mentions": 5
+ },
+ "卡死克": {
+  "en": "carbaryl",
+  "source": "qwen",
+  "mentions": 5
+ },
+ "苯来特": {
+  "en": "benomyl",
+  "source": "qwen",
+  "mentions": 5
+ },
+ "甲霉灵超细": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 5
+ },
+ "虫螨克": {
+  "en": "methomyl",
+  "source": "qwen",
+  "mentions": 5
+ },
+ "大生": {
+  "en": "Validamycin",
+  "source": "qwen",
+  "mentions": 5
+ },
+ "多霉威": {
+  "en": "dimethomorph",
+  "source": "qwen",
+  "mentions": 5
+ },
+ "恶甲": {
+  "en": "metalaxyl",
+  "source": "qwen",
+  "mentions": 5
+ },
+ "安克": {
+  "en": "azoxystrobin",
+  "source": "qwen",
+  "mentions": 5
+ },
+ "治萎灵": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 5
+ },
+ "混合脂肪酸": {
+  "en": "mixed fatty acids",
+  "source": "qwen",
+  "mentions": 5
+ },
+ "多百": {
+  "en": "myclobutanil",
+  "source": "qwen",
+  "mentions": 5
+ },
+ "科博": {
+  "en": "Koble",
+  "source": "qwen",
+  "mentions": 5
+ },
+ "驱蛆磷": {
+  "en": "trichlorfon",
+  "source": "qwen",
+  "mentions": 5
+ },
+ "涕灭威": {
+  "en": "aldicarb",
+  "source": "qwen",
+  "mentions": 5
+ },
+ "禾枯灵": {
+  "en": "procymidone",
+  "source": "qwen",
+  "mentions": 5
+ },
+ "噻菌茂": {
+  "en": "thiophanate",
+  "source": "qwen",
+  "mentions": 5
+ },
+ "噻森铜": {
+  "en": "thiosulfatecopper",
+  "source": "qwen",
+  "mentions": 5
+ },
+ "米满": {
+  "en": "emamectin",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "印楝素": {
+  "en": "azadirachtin",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "灭幼脲": {
+  "en": "novaluron",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "易保": {
+  "en": "fludioxonil",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "鱼藤精": {
+  "en": "rotenone",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "柴油": {
+  "en": "diesel",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "氧乐果": {
+  "en": "omethoate",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "十三吗啉": {
+  "en": "tridecylmorpholine",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "速灭威": {
+  "en": "buprofezin",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "绿色功夫": {
+  "en": "Lambda-cyhalothrin",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "赛波凯": {
+  "en": "Spirotetramat",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "克菌灵": {
+  "en": "chlorothalonil",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "克菌康": {
+  "en": "ipconazole",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "密达": {
+  "en": "mithramycin",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "双甲脒": {
+  "en": "formamidine",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "靠山水分散微": {
+  "en": "mancozeb",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "增效氰马": {
+  "en": "spinosad-thiamethoxam",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "硫丹": {
+  "en": "endosulfan",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "杜邦克露": {
+  "en": "chlorothalonil",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "高效氟氯氰菊酯": {
+  "en": "flufenoxystrothalamine",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "虫酰肼": {
+  "en": "triamide",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "施加乐": {
+  "en": "iprodione",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "抗菌剂402": {
+  "en": "kasugamycin",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "菇类蛋白多糖": {
+  "en": "glucoprotein-polysaccharide",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "菌必克": {
+  "en": "Validamycin",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "科能": {
+  "en": "metalaxyl-mancozeb",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "灭克": {
+  "en": "carbofuran",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "氰霜唑": {
+  "en": "cyazofamid",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "氯硝铵": {
+  "en": "chlorothalonil",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "瑞毒铜": {
+  "en": "copper oxychloride",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "炭疸福美": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "粉霉灵": {
+  "en": "thiophanate",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "稻丰散": {
+  "en": "deltamethrin",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "地乐胺": {
+  "en": "dimefox",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "蚜灭多": {
+  "en": "dimecron",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "溴氰菊酯丁": {
+  "en": "deltamethrin",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "灭多威丁": {
+  "en": "emamectin",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "呋喃丹": {
+  "en": "furadan",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "快杀灵": {
+  "en": "fenpropathrin",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "特力克": {
+  "en": "teflubutamide",
+  "source": "qwen",
+  "mentions": 4
+ },
+ "翠贝干": {
+  "en": "tebucozec",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "硫磷": {
+  "en": "phosphorus sulfide",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "绿菜宝": {
+  "en": "Fenpropathrin",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "乙酰甲胺磷": {
+  "en": "acephate",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "溴马": {
+  "en": "bromopropyl",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "克抗灵": {
+  "en": "clozazol",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "除虫脲": {
+  "en": "deltamethrin",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "福美锌": {
+  "en": "zineb",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "抗霉灵": {
+  "en": "triflumizole",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "浏阳霉素": {
+  "en": "spiromesifen",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "高渗吡虫啉": {
+  "en": "thiamethoxam",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "敌锈钠": {
+  "en": "fentin",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "西维因": {
+  "en": "sevin",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "灭脲3号": {
+  "en": "novaluron",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "米螨": {
+  "en": "fenazacone",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "集琦虫螨克": {
+  "en": "emamectin",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "灭螨猛": {
+  "en": "etoxazole",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "霸螨灵": {
+  "en": "fenbutatin-oxide",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "斑潜净": {
+  "en": "spinosad",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "蚧虱速杀高渗": {
+  "en": "acetamiprid",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "大功臣": {
+  "en": "Deltamethrin",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "灭虫灵": {
+  "en": "emamectin",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "抑快净": {
+  "en": "fludioxonil",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "乙膦铝": {
+  "en": "fosetyl-aluminum",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "福美双或拌种双": {
+  "en": "thiophanate",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "植病灵2号": {
+  "en": "acetamiprid",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "二嗪磷": {
+  "en": "diazinon",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "适乐时": {
+  "en": "fludioxonil",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "脂铜": {
+  "en": "copper oleate",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "敌力康": {
+  "en": "tebuconazole",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "茴蒿素": {
+  "en": "artemisinin",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "灭菌灵": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "疫霜灵": {
+  "en": "iprodione",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "杜邦克露可湿": {
+  "en": "chlorothalonil",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "瑞毒铝铜": {
+  "en": "mancozeb",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "萎福双": {
+  "en": "thiophanate-methyl-carbendazim",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "灭病威": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "铁灭克": {
+  "en": "carbofuran",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "甲基对硫磷": {
+  "en": "methamidophos",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "菊马丁": {
+  "en": "cypermethrin",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "功夫菊酯丁": {
+  "en": "bifenthrin-cypermethrin",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "久效磷": {
+  "en": "diazinon",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "丙溴磷": {
+  "en": "propham",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "快灵": {
+  "en": "triazophos",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "稻脚青": {
+  "en": "procymidone",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "粉锈灵": {
+  "en": "triacarb",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "三环唑": {
+  "en": "tricyclazole",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "稻瘟灵": {
+  "en": "prohexadione",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "克螨蝇": {
+  "en": "deltamethrin",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "噻嗪酮": {
+  "en": "thiazine",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "稻丰灵": {
+  "en": "triazophos",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "稻虱净": {
+  "en": "Yuxuelide",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "吡虫杀": {
+  "en": "imidacloprid",
+  "source": "qwen",
+  "mentions": 3
+ },
+ "菜喜": {
+  "en": "Carbendazim",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "蚜螨净": {
+  "en": "pyridaben",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "中西菊酯": {
+  "en": "lambda-cyhalothrin",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "三氯杀螨醇": {
+  "en": "triflumuron",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "巴丹": {
+  "en": "carbaryl",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "达科宁": {
+  "en": "myclobutanil",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "水胺硫磷": {
+  "en": "sulfotep",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "氯马": {
+  "en": "lambda-cyhalothrin",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "保鲜克": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "灭蛀灵": {
+  "en": "deltamethrin",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "甲基硫菌灵超微": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "杀螟硫磷": {
+  "en": "methomyl",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "杀铃脲": {
+  "en": "emamectin",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "害扑威": {
+  "en": "carbaryl",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "多霉灵威": {
+  "en": "carbendazim",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "伏杀磷": {
+  "en": "fosetyl-aluminum",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "三唑酮硫": {
+  "en": "tebuconazole-thiophanate",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "蚜灭磷": {
+  "en": "pirimicarb",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "螨克": {
+  "en": "bifenthrin",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "复方浏阳霉素": {
+  "en": "abamectin",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "仙生": {
+  "en": "zeamine",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "多宁": {
+  "en": "pyraclostrobin",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "病毒星": {
+  "en": "Virastar",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "甲基克杀螨": {
+  "en": "propargite",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "瑞毒锰锌": {
+  "en": "metalaxyl-mancozeb",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "氢氧化铜可湿性微粒": {
+  "en": "copper hydroxide",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "二噻农加碱性氯化铜": {
+  "en": "thiodicarb-cupric chloride",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "蚜克星": {
+  "en": "pymetrozine",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "二甲菌核利": {
+  "en": "iprodione",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "施宝灵": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "多菌灵2号": {
+  "en": "carbendazim",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "扑病佳": {
+  "en": "Pupuji",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "百树菊酯": {
+  "en": "bifenthrin",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "抗蚜威超微": {
+  "en": "pirimicarb",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "克蚜星": {
+  "en": "pymetrozine",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "满穗": {
+  "en": "metconazole",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "卡霉能": {
+  "en": "metconazole",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "百可宁": {
+  "en": "mancozeb",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "武夷霉素": {
+  "en": "streptomycin",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "克炭灵": {
+  "en": "carbendazim",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "安克·锰锌": {
+  "en": "azoxystrobin-mancozeb",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "金雷甲霜灵锰锌": {
+  "en": "metalaxyl-mancozeb",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "宝福斯": {
+  "en": "metalaxyl-mancozeb",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "防霉宝水溶性": {
+  "en": "prochloraz",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "琥胶肥铜": {
+  "en": "mancozeb-copper",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "甲基立枯灵": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "克炭疽": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "速克灵或灰霉净": {
+  "en": "iprodione",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "杀霉灵": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "丙烯酸-恶霉-甲霜": {
+  "en": "probenazole-iprodione-metalaxyl",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "优氯特": {
+  "en": "Yuchout",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "乙膦·锰锌": {
+  "en": "ethirimol-mancozeb",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "高渗阿维菌素": {
+  "en": "emamectin",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "嘧霉胺": {
+  "en": "probenazole",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "世高可分散": {
+  "en": "tebuconazole",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "灭菌强": {
+  "en": "myclobutanil",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "世高可湿性微": {
+  "en": "tebuconazole",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "定虫隆": {
+  "en": "emamectin",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "氟虫脲": {
+  "en": "flufenoxuron",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "伏虫隆": {
+  "en": "flufenoxuron",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "特富灵": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "丁硫克百威": {
+  "en": "carbendazim-thiodicarb",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "灭线磷": {
+  "en": "temephos",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "腐霉利或农利灵": {
+  "en": "procymidone",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "噻菌特": {
+  "en": "thiophanate",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "灰霉灵": {
+  "en": "iprodione",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "虫死净": {
+  "en": "cypermethrin",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "跳甲绝": {
+  "en": "fenazaquin",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "代森锰锌干悬": {
+  "en": "mancozeb",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "代森胺": {
+  "en": "dithianon",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "抑快净水分散性": {
+  "en": "propiconazole",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "菌立克": {
+  "en": "mancozeb",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "施纳宁": {
+  "en": "validamycin",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "灭蝇胺": {
+  "en": "diflubenzuron",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "氟铃脲": {
+  "en": "flufenoxystrobin",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "蚜虱净": {
+  "en": "pymethrin",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "蚜螨灵": {
+  "en": "etoxazole",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "绿乳铜丁": {
+  "en": "mancozeb-copper",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "爱比菌素": {
+  "en": "abamectin",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "噻虫嗪": {
+  "en": "thiamethoxam",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "卫福": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "乙蒜素": {
+  "en": "allium",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "特力克丁": {
+  "en": "thiodicarb",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "天王星丁": {
+  "en": "trichlorfon",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "辛氰丁": {
+  "en": "cypermethrin",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "灭蜗灵": {
+  "en": "metaldehyde",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "三唑酮丁": {
+  "en": "tebuconazole",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "可杀得微粒": {
+  "en": "mancozeb",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "棉隆": {
+  "en": "aldicarb",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "抗毒丰菇类蛋白多糖": {
+  "en": "kaspam",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "多来宝": {
+  "en": "Dowfolt",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "抗螨23": {
+  "en": "dicofol",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "甲敌": {
+  "en": "dichlorvos-phoxim",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "特谱唑": {
+  "en": "tebucozide",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "速克净": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "禾枯灵超微": {
+  "en": "tebuconazole",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "噻枯唑": {
+  "en": "thiophanate",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "杀虫单": {
+  "en": "triazophos",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "氯氰菊脂": {
+  "en": "lambda-cyhalothrin",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "叶枯宁": {
+  "en": "chlorothalonil",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "万强": {
+  "en": "Vydate",
+  "source": "qwen",
+  "mentions": 2
+ },
+ "世高水分散": {
+  "en": "fludioxonil",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "吡虫琳": {
+  "en": "thiamethoxam",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "啶虫咪": {
+  "en": "dinotefuran",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "唑蚜威": {
+  "en": "metaflumizone",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "叶青双": {
+  "en": "myclobutanil",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "氰戍菊酯": {
+  "en": "fenpropathrin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "甲羟翁": {
+  "en": "triflumizole",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "左右硫": {
+  "en": "sulfur",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "抗霉威": {
+  "en": "iprodione",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "碳疽福美": {
+  "en": "tebuconazole-thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "必备": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "百科": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "噻唑膦": {
+  "en": "thiazopyr",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "双神": {
+  "en": "cypermethrin-fenpropathrin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "万兴": {
+  "en": "Wanxing",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "高效顺式氯氰菊酯": {
+  "en": "lambda-cyhalothrin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "高渗高效氯氰菊酯": {
+  "en": "lambda-cyhalothrin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "敌虫菊酯": {
+  "en": "cypermethrin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "杀扑磷": {
+  "en": "sulfoxaflor",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "乙敌": {
+  "en": "dichlorvos",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "辉丰1号": {
+  "en": "flubendiamide",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "安绿宝": {
+  "en": "abamectin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "二氯异丙醚": {
+  "en": "dichlorprop",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "天力II号": {
+  "en": "Tianli II",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "恶霜锰锌": {
+  "en": "metalaxyl-mancozeb",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "对硫磷或辛硫磷或敌敌畏": {
+  "en": "parathion-methyl-phoxim-dichlorvos",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "福镁铁": {
+  "en": "mancozeb",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "唬胶肥酸铜": {
+  "en": "kuprozin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "福美胂": {
+  "en": "fumaronitrile",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "多氧霉素": {
+  "en": "polyoxin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "福美砷": {
+  "en": "fumaronitrile",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "链霉素可溶性": {
+  "en": "streptomycin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "402抗菌剂": {
+  "en": "captans",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "抑霉哇": {
+  "en": "thiabendazole",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "噻螨酮": {
+  "en": "hexythiazox",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "抗霉菌素120": {
+  "en": "kasugamycin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "敌菌酮": {
+  "en": "captafol",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "重柴油": {
+  "en": "heavy diesel oil",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "克菌丹或灭菌丹": {
+  "en": "captan",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "金雷多米尔": {
+  "en": "kinletoimid",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "苯霜灵锰锌": {
+  "en": "benomyl-mancozeb",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "二嗪农": {
+  "en": "diazinon",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "二氯萘醌": {
+  "en": "dichloronaphthoquinone",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "白粉松": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "多聚乙醛": {
+  "en": "polyethanolamide",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "防黑霉": {
+  "en": "chlorothalonil",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "待克利": {
+  "en": "tebucozide",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "灰霉速克": {
+  "en": "pyrimethanil",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "辟蚜雾": {
+  "en": "pymetrozine",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "绿得福": {
+  "en": "Lufenuron",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "梅塔": {
+  "en": "Metaflumizone",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "灭旱螺": {
+  "en": "metam",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "蜗灭佳": {
+  "en": "mesurol",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "防霉宝可溶性": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "防霉宝2号水溶性": {
+  "en": "myclobutanil",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "速可杀": {
+  "en": "thiacloprid",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "蚜虱速克": {
+  "en": "acetamiprid",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "铃蚜速灭": {
+  "en": "Lingyayasumie",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "灭虫多": {
+  "en": "triazophos",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "溴氰菊脂": {
+  "en": "deltamethrin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "快杀灵1号": {
+  "en": "triazophos",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "菌核利": {
+  "en": "myclobutanil",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "多氧清": {
+  "en": "polyoxymethylene",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "代森锰": {
+  "en": "mancozeb",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "双苯三唑醇": {
+  "en": "prothioconazole",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "敌磺钠": {
+  "en": "flusulfamide",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "多菌灵或福美双": {
+  "en": "carbendazim-or-thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "乙磷锰锌": {
+  "en": "mancozeb",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "根腐灵": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "甲基异柳磷": {
+  "en": "metaflumizone",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "络氨铜可湿性微粒": {
+  "en": "copper oxychloride",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "多菌清": {
+  "en": "carbendazim",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "黄萎绝": {
+  "en": "pyraclostrobin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "新植霉素": {
+  "en": "streptomycin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "锐丹": {
+  "en": "Ridomil",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "三氮唑核苷": {
+  "en": "triazole-nucleoside",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "康润1号": {
+  "en": "Kangrun1hao",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "病毒丹": {
+  "en": "karenite",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "克毒灵": {
+  "en": "kuduline",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "抗霉菌素": {
+  "en": "kasugamycin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "氧乐氰": {
+  "en": "spinosyn",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "农抗BO-10": {
+  "en": "Ampelomyces",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "复方甲基托布津": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "丁烯氟虫腈": {
+  "en": "flubendiamide",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "氟啶脲": {
+  "en": "flufenoxuron",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "虫螨腈": {
+  "en": "cyromazine",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "增效瑞毒霉": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "CT杀菌剂": {
+  "en": "copper acetate",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "嘧菌酯水": {
+  "en": "prothioconazole",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "金力士": {
+  "en": "tebuconazole",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "嗪胺灵": {
+  "en": "carfentrazip",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "加纳金": {
+  "en": "validamycin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "苗病清": {
+  "en": "metalaxyl",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "三氮唑核苷铜锌": {
+  "en": "triazole-nucleoside-copper-zinc",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "盐酸吗啉呱锌": {
+  "en": "morningine-zinc",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "盐酸吗啉呱铜": {
+  "en": "morningine-copper",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "根线灵": {
+  "en": "ethoprophos",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "阿维": {
+  "en": "avermectin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "复方甲基硫菌灵": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "吡吗啉": {
+  "en": "pyramiphos",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "斯克": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "多霉清": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "迈隆": {
+  "en": "Mylo",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "三乙膦酸铝右湿性": {
+  "en": "aluminum tris(ethyl phosphonate)",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "百菌通": {
+  "en": "validamycin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "百菌灵": {
+  "en": "thiophanate",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "甲霜灵可湿": {
+  "en": "metalaxyl",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "甲霜铝铜": {
+  "en": "metalaxyl-copper",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "普立克": {
+  "en": "propineb",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "必速灭微": {
+  "en": "bensultap",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "丙线": {
+  "en": "ethoprophos",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "赛得福": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "宝丽安": {
+  "en": "tebuconazole",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "多果定": {
+  "en": "myclobutanil",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "腐霉剂": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "联本菊酯": {
+  "en": "lambda-cyhalothrin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "百树得": {
+  "en": "Bifenthrin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "辛流磷": {
+  "en": "phoxim",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "万灵": {
+  "en": "triazophos",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "氟虫腈": {
+  "en": "fipronil",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "双星疫宝": {
+  "en": "Captafol-Mancozeb",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "霉多克": {
+  "en": "myclobutanil",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "普力": {
+  "en": "propineb",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "克毒宝": {
+  "en": "Kedubao",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "防霉室超微": {
+  "en": "myclobutanil",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "依得利": {
+  "en": "iprodione",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "辛硫磷800倍液或Bt": {
+  "en": "phoxim",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "桑宝": {
+  "en": "dimethoate",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "杀毒钒": {
+  "en": "mancozeb",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "雷多米尔": {
+  "en": "metalaxyl",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "络氨": {
+  "en": "copper oxychloride",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "五氯硝基苯400倍": {
+  "en": "pentachloronitrobenzene",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "青枯灵": {
+  "en": "streptomycin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "植病灵K号": {
+  "en": "salicylic acid",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "三氟氯氰菊酯": {
+  "en": "flufenoxystrobin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "噁霜灵锰锌": {
+  "en": "metalaxyl-mancozeb",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "棉隆微": {
+  "en": "aldicarb",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "十三吗啉丁": {
+  "en": "thiophenate-methyl",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "广克威": {
+  "en": "bifenthrin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "新辛": {
+  "en": "teflubenzuron",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "花叶宁": {
+  "en": "Zhanzhuangmycin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "扫灭利": {
+  "en": "lambda-cyhalothrin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "克虫神": {
+  "en": "Lambda-cyhalothrin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "锐劲特": {
+  "en": "triazophos",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "应得": {
+  "en": "probenazole",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "硫线磷": {
+  "en": "sulfotep",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "露克星": {
+  "en": "Lucens",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "二硝基邻甲酚": {
+  "en": "dinocap",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "甲基立枯磷丁": {
+  "en": "metalaxyl",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "强无螟": {
+  "en": "triazamate",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "三唑吡": {
+  "en": "triazopyr",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "灭克磷": {
+  "en": "ethoprophos",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "抑太保丁": {
+  "en": "teflubenzuron",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "保棉丹丁": {
+  "en": "triazophos",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "速凯丁": {
+  "en": "thifluthrin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "新百灵丁": {
+  "en": "thiacloprid",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "氯氰菊酯丁": {
+  "en": "lambda-cyhalothrin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "氰戊菊酯丁": {
+  "en": "fenvalerate",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "敌马合剂": {
+  "en": "Dimefox",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "功夫丁": {
+  "en": "lambda-cyhalothrin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "灭杀毙丁": {
+  "en": "abamectin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "溴马丁": {
+  "en": "bromopropylate",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "氯马丁": {
+  "en": "chloromartin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "桃小灵丁": {
+  "en": "chlorimartin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "赛丹丁": {
+  "en": "acetamiprid",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "抑霉威": {
+  "en": "iprodione",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "满适金": {
+  "en": "Movento",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "拉索": {
+  "en": "alachlor",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "乙草胺": {
+  "en": "acetochlor",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "氯氰": {
+  "en": "lambda-cyhalothrin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "加保扶": {
+  "en": "deltamethrin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "辉丰快克": {
+  "en": "thiamethoxam",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "杀螟丹": {
+  "en": "carbaryl",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "五多合剂": {
+  "en": "carbendazim-thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "苗菌敌": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "靠山水": {
+  "en": "Kor Gard",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "拌种双拌": {
+  "en": "thiram",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "多虫清": {
+  "en": "deltamethrin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "施特灵": {
+  "en": "streptomycin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "草酸青霉": {
+  "en": "penicillium",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "好速净": {
+  "en": "teflubenzuron",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "烯唑酮": {
+  "en": "tebuconazole",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "287粉锈宁": {
+  "en": "carbendazim",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "立克锈": {
+  "en": "triticonazole",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "托福灵": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "增效甲霜灵": {
+  "en": "metalaxyl",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "瑞毒毒": {
+  "en": "rustamycin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "叶枯灵": {
+  "en": "validamycin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "二硫氰基甲烷": {
+  "en": "probenazole",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "施宝克": {
+  "en": "Schizotend",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "灭枯散": {
+  "en": "tricyclazole",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "烯效唑": {
+  "en": "uniconazole",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "益舒宝": {
+  "en": "Yishubao",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "霜疫净": {
+  "en": "metalaxyl",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "乙磷·锰锌": {
+  "en": "ethirimol-mancozeb",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "丰米超微": {
+  "en": "flutriafol",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "稻瘟净": {
+  "en": "isoprothiolane",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "苯莱特": {
+  "en": "carbendazim",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "瘟曲克星": {
+  "en": "myclobutanil",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "保穗宁": {
+  "en": "propiconazole",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "噻唑锌": {
+  "en": "thiazole-copper",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "三氯异氰尿酸": {
+  "en": "trichloroisocyanuric acid",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "宁南霉素": {
+  "en": "nenandamycin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "浸种灵": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "氟乐灵": {
+  "en": "fluchloralin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "高效氯氟氰菊酯": {
+  "en": "lambda-cyhalothrin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "三苯醋锡": {
+  "en": "thiophanate",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "聚乙醛": {
+  "en": "polyvinyl alcohol",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "杀螺胺": {
+  "en": "niclosamide",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "杀螺胺乙醇胺盐": {
+  "en": "niclosamide",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "一六0五": {
+  "en": "parathion",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "叶菌唑": {
+  "en": "metconazole",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "喹啉铜": {
+  "en": "copper(II) quinolate",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "噻枯唑-018": {
+  "en": "thiophosphoric acid",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "冠菌清": {
+  "en": "fludioxonil",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "锄尽": {
+  "en": "acylami",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "阿克泰": {
+  "en": "Chlorantraniliprole",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "康福多": {
+  "en": "novaluron",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "绿洲一号": {
+  "en": "Lambda-cyhalothrin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "易福": {
+  "en": "emamectin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "丁醚脲": {
+  "en": "diflubenzuron",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "农抗B0-10": {
+  "en": "A120",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "硫黄": {
+  "en": "sulfur",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "加收米": {
+  "en": "thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "安打": {
+  "en": "fenvalerate",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "天王星联苯菊酯": {
+  "en": "lambda-cyhalothrin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "托尔克": {
+  "en": "Tolch",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "多·福": {
+  "en": "thiophanate-methyl-fenvalerate",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "多·硫": {
+  "en": "carbendazim-thiophanate-methyl",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "稻瘟酰胺": {
+  "en": "prohexadione-calcium",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "烯丙苯噻唑": {
+  "en": "prothioconazole",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "丙硫多菌灵": {
+  "en": "propiconazole-carbendazim",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "三苯基乙酸锡": {
+  "en": "tridecymethyltin",
+  "source": "qwen",
+  "mentions": 1
+ },
+ "高渗乙蒜素": {
+  "en": "allicin",
+  "source": "qwen",
+  "mentions": 1
+ }
+}

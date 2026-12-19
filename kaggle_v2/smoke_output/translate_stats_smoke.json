@@ -1,0 +1,70 @@
+{
+ "records": {
+  "items": 400,
+  "passed_first_try": 337,
+  "passed_after_retry": 33,
+  "failed_after_retry": 30,
+  "pass_rate": 0.925,
+  "problems_left_by_type": {
+   "number": 18,
+   "Chinese characters left": 7,
+   "dilution not written as N-fold": 4,
+   "time": 4,
+   "percentage": 2,
+   "pest name": 1
+  }
+ },
+ "questions": {
+  "items": 400,
+  "passed_first_try": 307,
+  "passed_after_retry": 53,
+  "failed_after_retry": 40,
+  "pass_rate": 0.9,
+  "problems_left_by_type": {
+   "pest name": 25,
+   "Chinese characters left": 12,
+   "number": 3,
+   "no JSON in reply": 1,
+   "empty translation": 1
+  }
+ },
+ "records_in_this_run": 400,
+ "questions_in_this_run": 400,
+ "records_total": 6042,
+ "questions_total": 2630,
+ "minutes_this_run": 17.3,
+ "model_load_minutes": 3.0,
+ "review_sample": {
+  "records": {
+   "items": 30,
+   "passed_first_try": 26,
+   "passed_after_retry": 4,
+   "failed_after_retry": 0,
+   "pass_rate": 1.0,
+   "problems_left_by_type": {}
+  },
+  "questions": {
+   "items": 30,
+   "passed_first_try": 22,
+   "passed_after_retry": 5,
+   "failed_after_retry": 3,
+   "pass_rate": 0.9,
+   "problems_left_by_type": {
+    "pest name": 3
+   }
+  }
+ },
+ "seconds_per_item_without_model_load": {
+  "records": 1.286,
+  "questions": 0.858
+ },
+ "estimate_full_run_hours": {
+  "generation": 2.79,
+  "plus_install_and_model_load": 3.19,
+  "batch_size_timed": {
+   "records": 400,
+   "questions": 400
+  },
+  "advice": "one run"
+ }
+}

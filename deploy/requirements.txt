@@ -1,0 +1,11 @@
+# Online demo (Render free tier, 512 MB). No PyTorch: query embeddings use fastembed (ONNX).
+# Versions = the ones tested on the PC (Python 3.12.13) on 14 Dec 2026.
+fastembed==0.9.1
+onnxruntime==1.32.0
+faiss-cpu==1.16.1
+numpy==2.5.5
+rank-bm25==0.2.2
+fastapi==0.168.0
+uvicorn==0.57.0
+gradio==6.33.0
+openai==3.68.0

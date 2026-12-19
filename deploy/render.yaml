@@ -1,0 +1,23 @@
+# Render Blueprint: one free web service (FastAPI + Gradio on one link).
+services:
+  - type: web
+    name: tarag-488-demo
+    runtime: python
+    plan: free
+    region: singapore
+    buildCommand: pip install -r requirements.txt && python -c "from engine import embedder; embedder()"
+    startCommand: uvicorn app:app --host 0.0.0.0 --port $PORT --workers 1
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.13
+      - key: GROQ_API_KEY
+        sync: false          # Render asks you for the value; it is never stored in GitHub
+      - key: LLM_MODEL
+        value: openai/gpt-oss-20b
+      - key: MAX_QUESTIONS_PER_HOUR
+        value: "30"
+      - key: OMP_NUM_THREADS
+        value: "1"
+      - key: MALLOC_ARENA_MAX
+        value: "2"

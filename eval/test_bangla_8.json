@@ -1,0 +1,214 @@
+[
+ {
+  "qid": "bn001",
+  "query_en": "The larval period of the apple leaf roller moth has arrived recently. How should I manage the fruit trees?",
+  "query_bn": "আপেল পাতার রোলার মথের লার্ভা পর্যায় এখনই এসেছে। ফলের গাছগুলো কীভাবে পরিচালনা করব?",
+  "query_bn_to_en": "The larval stage of the apple leaf roller moth has just arrived. How should I manage the fruit trees?",
+  "gold": [
+   "723_2"
+  ],
+  "time_category": 1,
+  "reference_answer": "Combine pest control with treatment of this pest; for specific methods, refer to the apple codling moth.",
+  "passed": true,
+  "attempts": 1,
+  "checks": {
+   "similarity": 0.9803,
+   "bangla_ratio": 1.0,
+   "missing_numbers": [],
+   "same_meaning": true,
+   "same_pest_or_disease": true,
+   "same_time_or_stage": true,
+   "reason": "The translation accurately conveys the pest, the larval stage, the recent timing, and the request for management advice.",
+   "passed": true,
+   "problems": []
+  },
+  "translator": "openai/gpt-oss-20b",
+  "checker": "qwen/qwen3.8-27b"
+ },
+ {
+  "qid": "bn002",
+  "query_en": "During the garlic growing period, how to prevent red root rot? What aspects should I pay attention to normally?",
+  "query_bn": "রসুন চাষের সময় লাল মূল পচন কীভাবে প্রতিরোধ করব? সাধারণত কোন বিষয়গুলিতে মনোযোগ দিতে হবে?",
+  "query_bn_to_en": "How can I prevent red root rot during garlic cultivation? What factors should generally be paid attention to?",
+  "gold": [
+   "2210_3"
+  ],
+  "time_category": 1,
+  "reference_answer": "Plant excellent varieties such as Zhongzhi Zhong Shu 5, Jiafen 10, 15, Jinfen 65, and Canada 8. Rotate with non-Solanaceae vegetables for more than 3 years. Choose disease-free land for seedling raising; adopt high-bed cultivation, minimize root injury when transplanting, and apply well-decomposed organic fertilizer.",
+  "passed": true,
+  "attempts": 1,
+  "checks": {
+   "similarity": 0.9688,
+   "bangla_ratio": 1.0,
+   "missing_numbers": [],
+   "same_meaning": true,
+   "same_pest_or_disease": true,
+   "same_time_or_stage": true,
+   "reason": "The translation accurately conveys the original question about preventing red root rot during the garlic growing period and the necessary precautions.",
+   "passed": true,
+   "problems": []
+  },
+  "translator": "openai/gpt-oss-20b",
+  "checker": "qwen/qwen3.8-27b"
+ },
+ {
+  "qid": "bn003",
+  "query_en": "Is it easy for rapeseed to be damaged by the cold wave in late autumn? How to prevent it?",
+  "query_bn": "রেপসিড কি দেরি শরতে ঠান্ডা ঢেউয়ে সহজে ক্ষতিগ্রস্ত হয়? কীভাবে তা রোধ করা যায়?",
+  "query_bn_to_en": "Is rapeseed more susceptible to damage from late frost? How can this be prevented?",
+  "gold": [
+   "2745_1"
+  ],
+  "time_category": 2,
+  "reference_answer": "Agricultural Control: Select cold-resistant rapeseed varieties according to local conditions. Sow at the appropriate time, thin the seedlings in a timely manner, maintain a reasonable seedling density, and cultivate strong seedlings. Apply additional phosphorus and potassium fertilizers as well as organic fertilizers. Cover the rows of rapeseed seedlings with well-decomposed farmyard manure, rice husks, or crop straw to prevent ice and snow from directly attacking the roots of the seedlings. Remove the cover in time after the frost is over to effectively prevent frost damage. Chemical Control: When rapeseed has 6–7 true leaves, spray a 1,000-fold dilution of 15% uniconazole to promote the growth and development of rapeseed and improve its cold resistance. Spraying a 80–100-fold dilution of 27% high-fat emulsion before a cold wave can also effectively prevent frost damage.",
+  "passed": true,
+  "attempts": 1,
+  "checks": {
+   "similarity": 0.7563,
+   "bangla_ratio": 1.0,
+   "missing_numbers": [],
+   "same_meaning": true,
+   "same_pest_or_disease": true,
+   "same_time_or_stage": true,
+   "reason": "The translation accurately conveys the query about rapeseed damage from cold waves in late autumn and prevention methods.",
+   "passed": true,
+   "problems": []
+  },
+  "translator": "openai/gpt-oss-20b",
+  "checker": "qwen/qwen3.8-27b"
+ },
+ {
+  "qid": "bn004",
+  "query_en": "By May, is pear leaf curl psylla likely to appear? What should I do in advance?",
+  "query_bn": "মে মাসে কি নাশপাতি পাতার কুঁড়ি পোকা দেখা যাবে? আগেভাগে কী করা উচিত?",
+  "query_bn_to_en": "Will you see budworms on the leaves of the papaya tree in May? What should be done in advance?",
+  "gold": [
+   "423_2"
+  ],
+  "time_category": 2,
+  "reference_answer": "Spray Fenbu Haiji Mie 2 at 500–3,500-fold dilution, or 5% Casidik emulsifiable concentrate at 15,000-fold dilution, or Emeimling at 2,000-fold dilution, etc., plus Special King.",
+  "passed": false,
+  "attempts": 2,
+  "checks": {
+   "similarity": 0.4855,
+   "bangla_ratio": 1.0,
+   "missing_numbers": [],
+   "same_meaning": false,
+   "same_pest_or_disease": false,
+   "same_time_or_stage": true,
+   "reason": "The translation incorrectly identifies the pest as a bud worm instead of pear leaf curl psylla.",
+   "passed": false,
+   "problems": [
+    "back-translation too different (similarity 0.4855)",
+    "checker: same_meaning = false (The translation incorrectly identifies the pest as a bud worm instead of pear leaf curl psylla.)",
+    "checker: same_pest_or_disease = false (The translation incorrectly identifies the pest as a bud worm instead of pear leaf curl psylla.)"
+   ]
+  },
+  "translator": "openai/gpt-oss-20b",
+  "checker": "qwen/qwen3.8-27b"
+ },
+ {
+  "qid": "bn005",
+  "query_en": "From April to May, how to effectively control the hawkmoth?",
+  "query_bn": "এপ্রিল থেকে মে পর্যন্ত, হক মথকে কার্যকরভাবে কীভাবে নিয়ন্ত্রণ করবেন?",
+  "query_bn_to_en": "How to effectively control the hawk moth from April to May?",
+  "gold": [
+   "333_2"
+  ],
+  "time_category": 3,
+  "reference_answer": "Correct preventive measures for this period: In the Nanchang area, late April to mid-May is the emergence period of the first generation of the Spotted Sphinx Moth adults. Although references indicate that separate control is not necessary, adult numbers can be monitored and reduced by setting light traps, while maintaining field hygiene to reduce pest breeding grounds.",
+  "passed": true,
+  "attempts": 1,
+  "checks": {
+   "similarity": 0.7861,
+   "bangla_ratio": 1.0,
+   "missing_numbers": [],
+   "same_meaning": true,
+   "same_pest_or_disease": true,
+   "same_time_or_stage": true,
+   "reason": "The translation accurately conveys the time frame, the specific pest (hawkmoth), and the intent of the question.",
+   "passed": true,
+   "problems": []
+  },
+  "translator": "openai/gpt-oss-20b",
+  "checker": "qwen/qwen3.8-27b"
+ },
+ {
+  "qid": "bn006",
+  "query_en": "At this time, is tomato prone to gray mold? What should I pay attention to?",
+  "query_bn": "এই সময়ে টমেটো কি ধূসর ছত্রাকের প্রবণ? কী কী বিষয়ে মনোযোগ দিতে হবে?",
+  "query_bn_to_en": "Are tomatoes prone to gray mold at this time? What points should be paid attention to?",
+  "gold": [
+   "1707_3"
+  ],
+  "time_category": 3,
+  "reference_answer": "Agricultural control: Thoroughly clean up diseased residues after harvesting and rotate with non-host plants. Chemical control: Apply treatments before water-induced fruiting or at the early stage of disease, options include 50% Fenpropathrin wettable powder at a 2000-fold dilution or 50% Profenofos wettable powder at a 1500-fold dilution, once every 7–10 days, for 2–3 consecutive times.",
+  "passed": true,
+  "attempts": 1,
+  "checks": {
+   "similarity": 0.9587,
+   "bangla_ratio": 1.0,
+   "missing_numbers": [],
+   "same_meaning": true,
+   "same_pest_or_disease": true,
+   "same_time_or_stage": true,
+   "reason": "The translation accurately conveys the specific time reference, the disease (gray mold), and the request for precautions.",
+   "passed": true,
+   "problems": []
+  },
+  "translator": "openai/gpt-oss-20b",
+  "checker": "qwen/qwen3.8-27b"
+ },
+ {
+  "qid": "bn007",
+  "query_en": "During storage, is apple prone to anthracnose? How should it be prevented?",
+  "query_bn": "সংরক্ষণের সময় কি আপেল অ্যান্থ্রাকনোসে আক্রান্ত হতে পারে? কীভাবে তা প্রতিরোধ করা যায়?",
+  "query_bn_to_en": "Can apples be affected by anthracnose during storage? How can it be prevented?",
+  "gold": [
+   "611_4"
+  ],
+  "time_category": 4,
+  "reference_answer": "Strengthen storage management, remove diseased fruits before storage, and pay attention to controlling the temperature inside the storage. Especially in the later storage period when the temperature rises, inspections should be strengthened, and diseased fruits should be removed in time.",
+  "passed": true,
+  "attempts": 1,
+  "checks": {
+   "similarity": 0.9073,
+   "bangla_ratio": 1.0,
+   "missing_numbers": [],
+   "same_meaning": true,
+   "same_pest_or_disease": true,
+   "same_time_or_stage": true,
+   "reason": "The translation accurately conveys the original question regarding apple anthracnose during storage and its prevention.",
+   "passed": true,
+   "problems": []
+  },
+  "translator": "openai/gpt-oss-20b",
+  "checker": "qwen/qwen3.8-27b"
+ },
+ {
+  "qid": "bn008",
+  "query_en": "Recently, how should routine management be done to prevent zucchini root rot and fruit rot?",
+  "query_bn": "সাম্প্রতিক সময়ে, কুমড়োর মূল পচন ও ফলের পচন রোধে নিয়মিত ব্যবস্থাপনা কীভাবে করা উচিত?",
+  "query_bn_to_en": "How should regular management be carried out to prevent root rot and fruit rot in cucumbers recently?",
+  "gold": [
+   "1927_2"
+  ],
+  "time_category": 4,
+  "reference_answer": "Chemical Control: After disease occurrence, spray 50% benomyl wettable powder at 1,500-fold dilution, or 36% methyl thiophanate suspension concentrate at 500–600-fold dilution, or 47% Garinon wettable powder at 700–800-fold dilution, spraying once every 10 days, for 2–3 consecutive times.",
+  "passed": true,
+  "attempts": 1,
+  "checks": {
+   "similarity": 0.7466,
+   "bangla_ratio": 1.0,
+   "missing_numbers": [],
+   "same_meaning": true,
+   "same_pest_or_disease": true,
+   "same_time_or_stage": true,
+   "reason": "The translation accurately conveys the meaning, correctly identifies the diseases (root and fruit rot), and preserves the time reference 'recently'.",
+   "passed": true,
+   "problems": []
+  },
+  "translator": "openai/gpt-oss-20b",
+  "checker": "qwen/qwen3.8-27b"
+ }
+]

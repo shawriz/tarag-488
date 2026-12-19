@@ -1,0 +1,304 @@
+[
+ {
+  "id": "H01",
+  "query": "The weather has warmed up recently. Is pea mosaic disease likely to occur? What preventive measures should I prepare in advance?",
+  "time_category": 1,
+  "relevant": [
+   "969_1"
+  ],
+  "note": "",
+  "reference_answer": "Agricultural control: choose disease-resistant varieties. Detect and remove diseased plants early."
+ },
+ {
+  "id": "H02",
+  "query": "To safely get broccoli through the storage period, what should routine management pay attention to? How to prevent gray mold?",
+  "time_category": 1,
+  "relevant": [
+   "3353_3"
+  ],
+  "note": "",
+  "reference_answer": "Agricultural control: thoroughly remove diseased residues in the greenhouse or indoor area after harvest and before planting. Chemical control: use fumigants for sterilization before planting. At the early stage of onset, you can choose 50% wettable powder of Puhaiyin, or 50% Nongliling wettable powder diluted 800–1200 times, or 50% Carbendazim wettable powder diluted 400–500 times, or 45% Tekduo suspension concentrate diluted 1200 times, or 40% Shijiale suspension concentrate diluted 800–1000 times, or 65% Thiophanate-methyl wettable powder, 50% Soluble Lysine wettable powder diluted 600–800 times for spraying."
+ },
+ {
+  "id": "H03",
+  "query": "During the seedling period of autumn vegetables, how to prevent and control damping-off disease? Are there any good methods?",
+  "time_category": 1,
+  "relevant": [
+   "2296_1"
+  ],
+  "note": "Name in data is a translation error: 'Cataplexy in green vegetables' means damping-off.",
+  "reference_answer": "Seed disinfection: Treat seeds with 0.2% of 75% wettable powder chlorothalonil based on seed weight."
+ },
+ {
+  "id": "H04",
+  "query": "How can peppers from flowering to young fruit stages avoid brown rot? What should you pay attention to in daily management?",
+  "time_category": 1,
+  "relevant": [
+   "1760_1"
+  ],
+  "note": "",
+  "reference_answer": "Chemical Control: You can choose 50% carbendazim wettable powder at a 1,500-fold dilution, or 75% chlorothalonil wettable powder at a 600-fold dilution, or 58% metalaxyl-manganese-zinc wettable powder at a 500-fold dilution, spraying once every 10 days for 2–3 consecutive times."
+ },
+ {
+  "id": "H05",
+  "query": "During this period, are rice plants prone to bacterial leaf streak? How should mature rice be managed to reduce disease?",
+  "time_category": 1,
+  "relevant": [
+   "3419_2"
+  ],
+  "note": "",
+  "reference_answer": "When the midrib at the base of the leaf becomes diseased, and it is initially water-soaked yellow-white, pesticides should be sprayed in time. Commonly used preparations include 35% Ke Zhuang per hectare? Leafazole wettable powder 420–525 g, or 50% Chlorobromoisocyanurate wettable powder 225–375 g, or 20% Thiram Copper suspension concentrate 300–390 g, or 3% Zhongshengmycin wettable powder 54–81 g, or 15% Leafazole wettable powder 300–375 g, or 20% Thibenzole wettable powder 450–600 g, or 72% Streptomycin Sulfate soluble powder 150–300 g, or 20% Thisen Copper suspension concentrate 300–375 g, or 5% Junduxin aqueous solution 124.5–180 g, or 45% Dazomet aqueous solution 345g spray."
+ },
+ {
+  "id": "H06",
+  "query": "Recently entering the peak adult stage, how can sesame pod borer occurrence be prevented?",
+  "time_category": 1,
+  "relevant": [
+   "2676_1"
+  ],
+  "note": "",
+  "reference_answer": "Physical control. Set up black lights to attract and kill during the peak adult period."
+ },
+ {
+  "id": "H07",
+  "query": "Is June the high incidence period for sunflower Sclerotinia rot? What medicine should be sprayed?",
+  "time_category": 1,
+  "relevant": [
+   "2800_3"
+  ],
+  "note": "",
+  "reference_answer": "Chemical control: During flowering or at the initial stage of disease, promptly spray 40% Sclerotinia wettable powder at a 1,000-fold dilution, or 50% SuKeling wettable powder at a 1,500-fold dilution, or 25% Myclobutanil emulsifiable concentrate at a 1,000-fold dilution, or 50% Carbendazim wettable powder at a 1,000-fold dilution, or 50% Fenhexamid wettable powder at a 1,500-fold dilution, or 40% Rhizoctonia solani wettable powder at a 1,000-fold dilution, or 50% Nongliling wettable agent at a 1,000-fold dilution, or 60% Fangmeibao superfine wettable powder diluted 1,000 times, or 70% methyl thiophanate wettable powder diluted 1,000 times. Spray once every 7 days, a total of 2–3 times."
+ },
+ {
+  "id": "H08",
+  "query": "Is tobacco prone to anthracnose in September and October? How can it be prevented?",
+  "time_category": 1,
+  "relevant": [
+   "2616_2"
+  ],
+  "note": "",
+  "reference_answer": "Chemical control: Spray 75% chlorothalonil wettable powder at a 500–800 times dilution, or 50% carbendazim wettable powder at a 500 times dilution, or 80% anthracnose fume wettable powder at a 500 times dilution, or 50% thiram wettable powder at a 500 times dilution, or 25% bromoxynil wettable powder at a 500 times dilution, or 70% mancozeb wettable powder at a 500 times dilution, or 80% Spank wettable powder 500-fold dilution. Spray once every 7–10 days, for 2–3 consecutive times."
+ },
+ {
+  "id": "H09",
+  "query": "During this period of high temperature and heavy rain, how to prevent and control bacterial stripe disease in maize?",
+  "time_category": 2,
+  "relevant": [
+   "3370_1"
+  ],
+  "note": "",
+  "reference_answer": "Agricultural control: Choose disease-resistant varieties according to local conditions. Avoid excessive nitrogen fertilizer, apply more phosphorus and potassium fertilizers, and cultivate strong seedlings. Water at the right time and in appropriate amounts; for low-lying and humid fields, drain water promptly after rain. After maize harvest in autumn, remove diseased residues from fields, carry them out, and destroy them centrally to reduce inoculum for the following year."
+ },
+ {
+  "id": "H10",
+  "query": "With the recent warm and rainy weather, is lettuce Sclerotinia rot likely to outbreak?",
+  "time_category": 2,
+  "relevant": [
+   "1877_1",
+   "1841_2"
+  ],
+  "note": "",
+  "reference_answer": "Agricultural control: Rotate with lily vegetables for more than 3 years; perform soil disinfection during the high-temperature summer season; cultivate seedlings of appropriate age with 6–8 true leaves; apply fully decomposed compost; plant with soil to improve film covering quality; use black mulch film at the appropriate time; increase phosphate and potassium fertilizer; perform mid-tillage during the peak of sporulation; remove diseased and lower leaves; perform one deep plowing after harvest. Chemical control: Before the disease appears after transplanting, fumigate with 3.5% tobacco agent Thiophanate-methyl, using 250g per mu in the evening, spraying once every 7 days for 3–4 consecutive times."
+ },
+ {
+  "id": "H11",
+  "query": "In autumn, will earthworm basal stem rot in the field outbreak more? What preparations should I make?",
+  "time_category": 2,
+  "relevant": [
+   "1898_2"
+  ],
+  "note": "Question says 'earthworm basal stem rot'; record is about earthworms (translation noise).",
+  "reference_answer": "During autumn heavy rains or after watering vegetable fields or seedbeds, use 0.1% tea seed water solution, or 50% phoxim emulsifiable concentrate diluted 1,000 times, or 80% trichlorfon wettable powder diluted 1,200 times, or 48% chlorpyrifos emulsifiable concentrate diluted 2,000 times for root drenching, with 250–300 kg of solution per mu."
+ },
+ {
+  "id": "H12",
+  "query": "With the arrival of autumn, will Chinese grasshoppers become more serious? How should they be dealt with?",
+  "time_category": 2,
+  "relevant": [
+   "1144_3",
+   "1144_1"
+  ],
+  "note": "",
+  "reference_answer": "Use natural enemies such as sparrows, frogs, and large parasitic flies for biological control."
+ },
+ {
+  "id": "H13",
+  "query": "In winter, what management practices should be followed to prevent side-feeding mites?",
+  "time_category": 2,
+  "relevant": [
+   "2393_2"
+  ],
+  "note": "",
+  "reference_answer": "Spray 0.5–1 degree lime sulfur, which can kill most overwintering insects and reduce the incidence the following year. Focus on spraying the tender leaves at the upper part of the branches; commonly used pesticides include 73% kermite emulsifiable concentrate diluted 2,000–3,000 times, and 35% aphid-mite emulsifiable concentrate diluted 2,000–4,000 times."
+ },
+ {
+  "id": "H14",
+  "query": "If I want to avoid tomato wilt during the summer rest period, what management should I pay attention to?",
+  "time_category": 2,
+  "relevant": [
+   "1718_5"
+  ],
+  "note": "",
+  "reference_answer": "Under high-temperature enclosed sheds, during the summer fallow period, apply 7,500–15,000 g of lime per hectare, plow and irrigate to adjust the soil to slightly alkaline. Then cover the shed and seal it; choose a sunny day for high-temperature exposure, raising the temperature to 60–70°C for continuous 5–7 days, which can effectively kill various soil pests and diseases."
+ },
+ {
+  "id": "H15",
+  "query": "How to treat asparagus purpura in summer and autumn?",
+  "time_category": 2,
+  "relevant": [
+   "1078_2"
+  ],
+  "note": "",
+  "reference_answer": "Chemical Control: Begin spraying at the early stage of disease with 30% basic copper sulfate (Green Guard) suspension concentrate 400-fold dilution, or 1:0.5:100 Bordeaux mixture, or 50% copper oxychloride wettable powder 500-fold dilution, or 47% Garinong wettable powder 800-fold dilution, or 75% chlorothalonil wettable powder 600-fold dilution, or 58% metalaxyl manganese zinc wettable powder 500-fold dilution. If the disease is severe, chlorothalonil or metalaxyl manganese-zinc can be sprayed alone. Stop using chemicals 7 days before harvest."
+ },
+ {
+  "id": "H16",
+  "query": "From late June to early July, is it the peak period for rice yellow stem borer? What pesticides should be used for prevention?",
+  "time_category": 3,
+  "relevant": [
+   "3440_2"
+  ],
+  "note": "Question says rice yellow stem borer, record is labelled 'Spodoptera exigua' (translation noise).",
+  "reference_answer": "During the peak period of the first generation adult moths, it is recommended to use a 1500-fold dilution of 20% cypermethrin emulsifiable concentrate or a 1000-fold dilution of 40% dimethoate emulsifiable concentrate for spray control."
+ },
+ {
+  "id": "H17",
+  "query": "It is September now. Is grape downy mildew likely? How should it be prevented and controlled?",
+  "time_category": 3,
+  "relevant": [
+   "1942_2"
+  ],
+  "note": "Question says grape downy mildew, record is 'Grape ring spot' (translation noise).",
+  "reference_answer": "In the early stage of disease, spray with 50% Carbendazim soluble powder at a 1,500-fold dilution, or Bordeaux mixture at a ratio of 1:0.7:200-fold, or 30% Basic Copper Sulfate suspension concentrate at a 400–500-fold dilution, or 70% Mancozeb wettable powder at a 500–600-fold dilution, or 75% Chlorothalonil wettable powder at a 600–700-fold dilution, or 50% Thiophanate-Methyl suspension concentrate at an 800-fold dilution, or 50% Carbendazim. Wettable powder 700-fold dilution. Spray once every 10–15 days, continuing for 3–4 times. The prevention period can be slightly later."
+ },
+ {
+  "id": "H18",
+  "query": "If I want to avoid rice stink bugs from late August to the end of September, what should I pay attention to in normal field management?",
+  "time_category": 3,
+  "relevant": [
+   "2318_4"
+  ],
+  "note": "",
+  "reference_answer": "Chemical control: During the peak period of young nymphs, spray 2.5% Gongfu emulsifiable concentrate at a 2,000–3,000-fold dilution, or 2.5% Bromocyclene emulsifiable concentrate at a 2,000-fold dilution, or 10% Imidacloprid wettable powder at a 1,500-fold dilution. Spray once every 7 days for 1–2 consecutive times."
+ },
+ {
+  "id": "H19",
+  "query": "Is it currently the high occurrence period for yellow hemp bridge fall armyworm? What pesticide should be sprayed for prevention?",
+  "time_category": 3,
+  "relevant": [
+   "2950_1"
+  ],
+  "note": "Question says yellow hemp bridge fall armyworm, record is labelled 'Spodoptera exigua' (translation noise).",
+  "reference_answer": "Set up a black light to trap and kill adult insects."
+ },
+ {
+  "id": "H20",
+  "query": "By early September, will yellow-striped armyworm start to increase? How should it be prevented?",
+  "time_category": 3,
+  "relevant": [
+   "1564_3"
+  ],
+  "note": "",
+  "reference_answer": "Before the mature larvae pupate, till the soil to destroy overwintering larvae in surface soil or decayed leaf residues."
+ },
+ {
+  "id": "H21",
+  "query": "It’s mid-June. How should rice bug be managed to prevent occurrence?",
+  "time_category": 3,
+  "relevant": [
+   "3447_3"
+  ],
+  "note": "",
+  "reference_answer": "Agricultural Control: Combine fall field cleaning, remove weeds in the field, and handle them in a centralized manner. Chemical Control: During the peak period of young larval stages, spray 2.5% Kungfu emulsifiable concentrate diluted 2,000–5,000 times, or 2.5% Brombcypermethrin emulsifiable concentrate diluted 2,000 times, or 10% imidacloprid wettable powder diluted 1,500 times. Spray once every 7 days, consecutively 1–2 times."
+ },
+ {
+  "id": "H22",
+  "query": "What are the key points for controlling rice locusts in China from mid-July to mid-August?",
+  "time_category": 3,
+  "relevant": [
+   "2686_2"
+  ],
+  "note": "",
+  "reference_answer": "Adults emerge from mid-July to mid-August. Control method: take advantage of the time when locust nymphs have not yet spread, concentrated on field ridges, field edges, ditches, and weeds, as well as within 5 meters of rice seedlings at the early spread stage, and apply chemicals promptly. The control standard in rice fields is an average of 1 nymph per clump. Pay attention to apply before the nymphs reach the 3rd instar. Pesticides can be 5% Rejente SC 5,000-fold dilution, 20% Fenoxycarb EC 4,000-fold dilution, or 20% Cypermethrin EC 4,000-fold dilution, 2.5% Bromopropylate EC 4,000-fold dilution, 2.5% Kufu Cypermethrin EC 4,000-fold dilution, 90% Trichlorfon 700-fold dilution, or 25% Insecticide Double aqueous Solution 600-fold dilution."
+ },
+ {
+  "id": "H23",
+  "query": "In April and from August to September, is Malus moth likely to occur? What should be paid attention to in regular management?",
+  "time_category": 3,
+  "relevant": [
+   "557_1"
+  ],
+  "note": "",
+  "reference_answer": "Apply crude oil or 50% dichlorvos emulsifiable concentrate diluted 100 times to the areas affected by larvae."
+ },
+ {
+  "id": "H24",
+  "query": "Is bacterial leaf spot on cucumber prone to occur in September and October? How should it be prevented?",
+  "time_category": 4,
+  "relevant": [
+   "1594_2"
+  ],
+  "note": "",
+  "reference_answer": "Strengthen disease-free production at cucumber seed production bases, select disease-free fields, and retain seeds for disease-free melons. Cultivate disease-free strong seedlings using disease-free soil seedbeds. Pay attention to timely wind protection, lower greenhouse temperature, and increase light. Increase application of well-rotted organic fertilizer, control irrigation after disease occurrence, and promote root development. Promote cultivation techniques such as high ridges, mulching, and dark irrigation. Pay attention to appropriate crop rotation, remove diseased residues, and promptly plow and sun-dry the soil."
+ },
+ {
+  "id": "H25",
+  "query": "If I want to avoid zinc deficiency disease after pruning in winter and spring, what routine management should I do?",
+  "time_category": 4,
+  "relevant": [
+   "330_1"
+  ],
+  "note": "",
+  "reference_answer": "Branch Coating Method: Use a solution with a concentration of 117g of zinc sulfate (containing 36% zinc) per liter of water. Slowly add zinc sulfate to the water and stir quickly until fully dissolved, then apply it to the fruit-bearing branches."
+ },
+ {
+  "id": "H26",
+  "query": "Autumn is here, how to prevent cowpea disease?",
+  "time_category": 4,
+  "relevant": [
+   "1222_2"
+  ],
+  "note": "",
+  "reference_answer": "Rotate with non-leguminous crops for more than 3 years. Use ridge or high-bed deep furrow planting, plant at reasonable density to prevent excessive surface moisture, and ensure timely drainage after rain. After harvest, collect and bury or burn the diseased plant residues deeply."
+ },
+ {
+  "id": "H27",
+  "query": "Before sprouting in early spring, are peanut fields prone to brown spot rot? How should it be managed normally?",
+  "time_category": 4,
+  "relevant": [
+   "592_1"
+  ],
+  "note": "Question says peanut brown spot rot, record is 'Apricot brown rot' (translation noise).",
+  "reference_answer": "Spray beauty 5 degrees lime sulfur."
+ },
+ {
+  "id": "H28",
+  "query": "Is it easy to get green onion white rot before sowing? How to prevent it?",
+  "time_category": 4,
+  "relevant": [
+   "2190_1"
+  ],
+  "note": "",
+  "reference_answer": "Seed disinfection. Before sowing, treat seeds with 0.3% of the seed weight of 50% Puhaiyin wettable powder."
+ },
+ {
+  "id": "H29",
+  "query": "In May, is corn flea beetle likely to occur? How can it be effectively prevented and controlled?",
+  "time_category": 4,
+  "relevant": [
+   "3046_1"
+  ],
+  "note": "Question says May; record time is 'Before broadcast' (time wording does not match well).",
+  "reference_answer": "Treat seeds with 50% phoxim emulsifiable concentrate at 0.3% of the seed weight, let them dry, and then sow."
+ },
+ {
+  "id": "H30",
+  "query": "Recently, it's a peak season for cucumber soft rot. Should we take preventive measures in advance?",
+  "time_category": 4,
+  "relevant": [
+   "1601_2"
+  ],
+  "note": "",
+  "reference_answer": "Chemical control: spray with a 500-fold dilution of 50% copper oxychloride wettable powder, or a 300-fold dilution of 14% copper complex aqueous solution."
+ }
+]

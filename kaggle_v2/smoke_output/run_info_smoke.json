@@ -1,0 +1,8 @@
+{
+ "model": "Qwen/Qwen2.5-14B-Instruct-AWQ",
+ "backend": "vllm",
+ "smoke": 30,
+ "part": 0,
+ "model_load_minutes": 3.0,
+ "started": "2026-12-13 19:12:39"
+}
