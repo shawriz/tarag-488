@@ -15,7 +15,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import config as C
 from pipeline import bangla
 
-API = C.BACKEND_URL
+API = os.getenv("BACKEND_URL", C.BACKEND_URL)
 EXAMPLES = [
     "During the initial outbreak period of mites, is hawthorn leaf mite likely to get sick? What should I do in advance?",
     "How can banana crown rot be managed after harvesting?",

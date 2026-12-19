@@ -1,0 +1,15 @@
+.venv
+__pycache__
+*.pyc
+.git
+*.log
+.DS_Store
+artifacts/
+artifacts_v2/
+data/raw/
+data/processed/
+results/
+eval/
+*.bat
+.vscode/
+.idea/
